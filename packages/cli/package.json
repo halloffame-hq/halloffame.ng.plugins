@@ -24,6 +24,9 @@
       "import": "./dist/index.mjs"
     }
   },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build": "tsdown",
     "check": "tsc --noEmit && vitest run && tsdown",
@@ -32,8 +35,8 @@
   },
   "dependencies": {
     "@h3ravel/musket": "^2.2.14",
-    "@h3ravel/shared": "^2.2.6",
-    "arkormx": "^2.12.7",
+    "@h3ravel/shared": "^2.2.7",
+    "arkormx": "^2.12.18",
     "dotenv": "^17.3.1",
     "kysely": "^0.28.15",
     "pg": "^8.19.0"
