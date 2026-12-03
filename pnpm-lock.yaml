@@ -86,11 +86,11 @@ importers:
         specifier: ^2.2.14
         version: 2.2.14(@types/node@25.9.5)(tsdown@0.22.14(tsx@4.23.1)(typescript@6.0.3))
       '@h3ravel/shared':
-        specifier: ^2.2.6
-        version: 2.2.6(@types/node@25.9.5)
+        specifier: ^2.2.7
+        version: 2.2.7(@types/node@25.9.5)
       arkormx:
-        specifier: ^2.12.7
-        version: 2.12.7(@types/node@25.9.5)(h3@2.0.1-rc.26)(tsdown@0.22.14(tsx@4.23.1)(typescript@6.0.3))
+        specifier: ^2.12.18
+        version: 2.12.18(@types/node@25.9.5)(h3@2.0.1-rc.26)(tsdown@0.22.14(tsx@4.23.1)(typescript@6.0.3))
       dotenv:
         specifier: ^17.3.1
         version: 17.4.2
@@ -594,8 +594,8 @@ packages:
   '@h3ravel/collect.js@5.4.0':
     resolution: {integrity: sha512-0PS7Yl30tQf3daHF0akEZ5XV5MnOq6BEsdtksCZl473bGJmrd0RQAdRIA34MEw9h+ilLhE2OhNIlYateffMvBA==}
 
-  '@h3ravel/contracts@2.2.6':
-    resolution: {integrity: sha512-GDljn+3qswJkhujfy5O7g6Cx4nbUXzwgYjsInQ5afLthhGNrQqOyCWIWQNzM4afquEWZ/0BV22J1gfGKZgN9Vw==}
+  '@h3ravel/contracts@2.2.7':
+    resolution: {integrity: sha512-ZpCEvAVgW4MurySYay8uES9C2L+PIlzA8JVXtoMONMMGJiKy3qn10nkbg5IrGWE1Eb61AxIpkyEgOUiZ2sGgRA==}
 
   '@h3ravel/musket@2.2.14':
     resolution: {integrity: sha512-OGXlh3L8c/MViCKWCx/pLmyiTggHeeHmh7R8A1l/fqcixnzTvyRWduW3K1qmtzjwbh53nZH8b64/Y9QJVORcgg==}
@@ -606,11 +606,11 @@ packages:
       tsdown:
         optional: true
 
-  '@h3ravel/shared@2.2.6':
-    resolution: {integrity: sha512-aB36v5gL698cjKwSlLtBKTR3QYmvCIzUxQuBkt7Tf00LR9+Q8sNTJ1VinZYE9CZ+BCawfuG1/YcSqDKUN3s6qg==}
+  '@h3ravel/shared@2.2.7':
+    resolution: {integrity: sha512-BCI+0qI66AeAATF58XVvKbwsSvdNl+YAKzObXlzWcUw+WTneBae3SY8UVl5QsiU+HCaTdVXSjUoYXMiXp7e7ag==}
 
-  '@h3ravel/support@2.2.6':
-    resolution: {integrity: sha512-/LYzW5eguyB7bcAKi8YNTghFjW57ynZ2r0v+ANjL7IcGl1FsrTspSu20jlPbMYqOu1mexe6V1D7DHN8soNDfeA==}
+  '@h3ravel/support@2.2.7':
+    resolution: {integrity: sha512-9jdlVzxoXcqZUwWTgE7QxVS6r2dI8L5w/KfBxQglVfOZHrpDTlz5ZpEnNn8S+eCt9y099J68cOik3tUdJYCTVA==}
     peerDependencies:
       h3: ^2.0.1-rc.22
     peerDependenciesMeta:
@@ -1386,111 +1386,133 @@ packages:
     resolution: {integrity: sha512-7cSJH6PaKLRBdCfiB4pM6EukvgOk5xV4tyuLOIOEqrHsbnV7brtyff7CjhZbeGozdIHoOnKOi5R7rrmCWN3QSw==}
     cpu: [arm64]
     os: [darwin]
+    deprecated: yuku-codegen is pure JavaScript since 0.14
 
   '@yuku-codegen/binding-darwin-x64@0.8.0':
     resolution: {integrity: sha512-mhooLL+L5ytMxgz4ueXCIirU796X2xj97d4KSQW1HxZGzX6h8wOk5bIAhGqcmOL2bqAmMZ+UkBTbPC9VpzKb/g==}
     cpu: [x64]
     os: [darwin]
+    deprecated: yuku-codegen is pure JavaScript since 0.14
 
   '@yuku-codegen/binding-freebsd-x64@0.8.0':
     resolution: {integrity: sha512-MHLOAlgGhdOh0ZfnWWnno4ljlFB04/Lox/7MIGYIvISMKFvejfC9Atb1t9G7pTVBvy+l5uqxzHGBSJUsDOOkTA==}
     cpu: [x64]
     os: [freebsd]
+    deprecated: yuku-codegen is pure JavaScript since 0.14
 
   '@yuku-codegen/binding-linux-arm-gnu@0.8.0':
     resolution: {integrity: sha512-Ur3Awo45Sc5/Fglr8WN5XIf4IwAsq8wLd917Du8ow6mStxsBTHqFiH+tT7d5jV0FqcJnwy8EHVczmgde0zTo1A==}
     cpu: [arm]
     os: [linux]
+    deprecated: yuku-codegen is pure JavaScript since 0.14
 
   '@yuku-codegen/binding-linux-arm-musl@0.8.0':
     resolution: {integrity: sha512-FIy7Ttx8oeUCd/8Y6IjnOsu+lRc6En+V/H67BlVphOeCySZAo5LU8VWrb4tv0DvjaSOzdm3DmdmRzmzN7NCqWQ==}
     cpu: [arm]
     os: [linux]
+    deprecated: yuku-codegen is pure JavaScript since 0.14
 
   '@yuku-codegen/binding-linux-arm64-gnu@0.8.0':
     resolution: {integrity: sha512-s+25wl1TLvf+7LzasPEi1RR1sDfVAU0i1QH601mn3vj+HudFYBYNZtUBKFaZvl645QR6vcaDaGHnOaMZhBR3ig==}
     cpu: [arm64]
     os: [linux]
+    deprecated: yuku-codegen is pure JavaScript since 0.14
 
   '@yuku-codegen/binding-linux-arm64-musl@0.8.0':
     resolution: {integrity: sha512-pRha3Cjm4AnA5wEuhpg+8XXoGfwz5X61/9a/VNxeau47+kH6xjJspkEloIy/HbHgUnvVRqVHoEHczdGZT2J9NA==}
     cpu: [arm64]
     os: [linux]
+    deprecated: yuku-codegen is pure JavaScript since 0.14
 
   '@yuku-codegen/binding-linux-x64-gnu@0.8.0':
     resolution: {integrity: sha512-GySXmiw5Dw99Ba3GMV2ExQVckihuangnrIpSJagPx8RFUNtwfmzpr2ibf8k31eEAE4YUofV7mEfJN5tN6+POnQ==}
     cpu: [x64]
     os: [linux]
+    deprecated: yuku-codegen is pure JavaScript since 0.14
 
   '@yuku-codegen/binding-linux-x64-musl@0.8.0':
     resolution: {integrity: sha512-8YFfcPZz44v8YyekWVKkNz/cD4t6DW62/dr03OVtMfwUtHfmo/8wpby0JKMleAOXbgWItSGw81LtwqM4I9oS0A==}
     cpu: [x64]
     os: [linux]
+    deprecated: yuku-codegen is pure JavaScript since 0.14
 
   '@yuku-codegen/binding-win32-arm64@0.8.0':
     resolution: {integrity: sha512-YhENbgkuzjsil+zDNV35oU3PQMDg2RXh8BPt915WCNAbIIHcqgYupHJF3564206+DbPkZtcDvcoa34Wb5B8tbQ==}
     cpu: [arm64]
     os: [win32]
+    deprecated: yuku-codegen is pure JavaScript since 0.14
 
   '@yuku-codegen/binding-win32-x64@0.8.0':
     resolution: {integrity: sha512-qvzSRABXe6/ndubx+RNwgbFVbs7Pqroz/q/UR6vm++xsmfcpkMF43B23jgNl2xi2IUrEt8C/L1bBslXp+LtgnA==}
     cpu: [x64]
     os: [win32]
+    deprecated: yuku-codegen is pure JavaScript since 0.14
 
   '@yuku-parser/binding-darwin-arm64@0.8.0':
     resolution: {integrity: sha512-04AakSJhI4mPrqhZzXdFyaEDh0YkfeqbnyYY3aCrmxeWfR/Xr8+kFn5sh+wZYN/5HatPniELKHixJuUCUyfBvg==}
     cpu: [arm64]
     os: [darwin]
+    deprecated: yuku-parser runs on yuku-core since 0.14
 
   '@yuku-parser/binding-darwin-x64@0.8.0':
     resolution: {integrity: sha512-BQJGI9bDeyb/X2rwhtXoBTQ9EtbkJtteX6C7cZ9jow0pqqmoOufgHPP2+m65GLk2eVNCBcfl3xlTGpJ7RFcviw==}
     cpu: [x64]
     os: [darwin]
+    deprecated: yuku-parser runs on yuku-core since 0.14
 
   '@yuku-parser/binding-freebsd-x64@0.8.0':
     resolution: {integrity: sha512-04hmgnU152wya88raI+RQhxZPgwXcHbfdNZLu3x5ggKnJVHLD8xZZLcWIKSs59CiEXL6PKVX1/cx8GoTYlaCaQ==}
     cpu: [x64]
     os: [freebsd]
+    deprecated: yuku-parser runs on yuku-core since 0.14
 
   '@yuku-parser/binding-linux-arm-gnu@0.8.0':
     resolution: {integrity: sha512-+cuJWUK13lwce721XGRjz7izSr2Q1U0RlHkDzdkohWpRWlttTqRdxNnaW13nDc47GBDrNsXMHx+KLcebeOeeGg==}
     cpu: [arm]
     os: [linux]
+    deprecated: yuku-parser runs on yuku-core since 0.14
 
   '@yuku-parser/binding-linux-arm-musl@0.8.0':
     resolution: {integrity: sha512-rOVPRqt9cm1YP/wPV+yyZh0FYr6UR/wm/BXslvLuge0LDewVvDrm/AxcDrwWuPAu61Nzdg2rMVfcNnrplCbC1w==}
     cpu: [arm]
     os: [linux]
+    deprecated: yuku-parser runs on yuku-core since 0.14
 
   '@yuku-parser/binding-linux-arm64-gnu@0.8.0':
     resolution: {integrity: sha512-pAoIozKr6E+ptpaQz4CZv1O7cay2f4m7kbd+DSQug5MKdUBTZZ18GdWSPvq0fwQYraH9hZlyLqrMaeP5W/ncrA==}
     cpu: [arm64]
     os: [linux]
+    deprecated: yuku-parser runs on yuku-core since 0.14
 
   '@yuku-parser/binding-linux-arm64-musl@0.8.0':
     resolution: {integrity: sha512-JCAg50ahXuYlrsIi1jmymX9X/9B0JYBRroAHnYttN44tAvCo1PFqukHrw1up6HvEOoLA0OjlM0Zwh60u3Gc/Zg==}
     cpu: [arm64]
     os: [linux]
+    deprecated: yuku-parser runs on yuku-core since 0.14
 
   '@yuku-parser/binding-linux-x64-gnu@0.8.0':
     resolution: {integrity: sha512-tEeVQ14etp7lpUqXzq+X5AlQzFH+m3TVDiCKIq17zxnxJ117DOVvoveWSkSMt/lj68z48SvZUMHe7xLvqtO1lg==}
     cpu: [x64]
     os: [linux]
+    deprecated: yuku-parser runs on yuku-core since 0.14
 
   '@yuku-parser/binding-linux-x64-musl@0.8.0':
     resolution: {integrity: sha512-+UGRYnF37nnbZNMsMjSGDXKUTIxYUmbbk3Lzib88sLK7kg2y80vjchYYoYsDUK9kAgqPWyA9hKGURHy/Kk9Few==}
     cpu: [x64]
     os: [linux]
+    deprecated: yuku-parser runs on yuku-core since 0.14
 
   '@yuku-parser/binding-win32-arm64@0.8.0':
     resolution: {integrity: sha512-l+7Va9/sX1ccRjzjJj6MR0arKsvHB5b419+pKbwzn+/18A/xfccWqmxXrn0C0NyVLlbEb3AV9Is+AbF72O85yA==}
     cpu: [arm64]
     os: [win32]
+    deprecated: yuku-parser runs on yuku-core since 0.14
 
   '@yuku-parser/binding-win32-x64@0.8.0':
     resolution: {integrity: sha512-dolKDTJv2xrWowDBEkvSaDvCsVFZOA7DCUuD+7DatglS68WbuxS4LudU5bzSeAOL5vgPpyGm82469cMLnL+6vQ==}
     cpu: [x64]
     os: [win32]
+    deprecated: yuku-parser runs on yuku-core since 0.14
 
   '@yuku-toolchain/types@0.8.0':
     resolution: {integrity: sha512-hL/raFM5V9UT2lVE/lIWDTWvANqSB8TvMVp+PgICehBa96KhTl/UpGm370JXaacukR+QnaHM2Yv6O/UcrzAFGg==}
@@ -1598,9 +1620,9 @@ packages:
   argparse@1.0.10:
     resolution: {integrity: sha512-o5Roy6tNG4SL/FOkCAN6RzjiakZS25RLYFrcMttJqbdd8BWrnA+fGz57iN5Pb06pvBGvl5gQ0B48dJlslXvoTg==}
 
-  arkormx@2.12.7:
-    resolution: {integrity: sha512-zVnfIfJui8917KmEfhC8moinT8eck8178gVOSR0mHllcBLb+zRkU3gez4swbPBlNa5MNYQHWP+wx0/NbqQuOdQ==}
-    engines: {node: '>=20.0.0'}
+  arkormx@2.12.18:
+    resolution: {integrity: sha512-4ItBAnbH+YGZLi9Nu03vZHP9SPwT+qtc+cfvYvgvUp2P3y0vVJTyIsG1nvqsVXGbl62maiRzR/GpjxbhKe8L9Q==}
+    engines: {node: '>=22.0.0'}
     hasBin: true
 
   assertion-error@2.0.1:
@@ -3502,12 +3524,15 @@ packages:
 
   yuku-ast@0.8.0:
     resolution: {integrity: sha512-trBzFsSa6k32vzNUCH6pFhAoTzWD/NifSYOIQ/6v14vXKh7TRhd2vDNIwRguGdXvcyfBNEEGcsfxFHrnJbS+FQ==}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-codegen@0.8.0:
     resolution: {integrity: sha512-f82SDo8moLRymtdYN7/cz2yRbWE6Pmbmph+mLj24QkIR8ASG/c2nETdHzBhV/3rR/r8K+qmy7+JqQV3thHAm8g==}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-parser@0.8.0:
     resolution: {integrity: sha512-obrazyE8Cyh79xTQS9wv44khnhvkXG1CDSSy0bg+Pjjla+iXkKXK2b6+LTYXSN3qvVfQxc0MN5qhNKYr9sl3Zw==}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   zod-to-json-schema@3.25.2:
     resolution: {integrity: sha512-O/PgfnpT1xKSDeQYSCfRI5Gy3hPf91mKVDuYLUHZJMiDFptvP41MSnWofm8dnCm0256ZNfZIM7DSzuSMAFnjHA==}
@@ -3921,7 +3946,7 @@ snapshots:
 
   '@h3ravel/collect.js@5.4.0': {}
 
-  '@h3ravel/contracts@2.2.6':
+  '@h3ravel/contracts@2.2.7':
     dependencies:
       h3: 2.0.1-rc.26
     transitivePeerDependencies:
@@ -3929,7 +3954,7 @@ snapshots:
 
   '@h3ravel/musket@2.2.14(@types/node@25.9.5)(tsdown@0.22.14(tsx@4.23.1)(typescript@6.0.3))':
     dependencies:
-      '@h3ravel/shared': 2.2.6(@types/node@25.9.5)
+      '@h3ravel/shared': 2.2.7(@types/node@25.9.5)
       chalk: 5.6.2
       commander: 14.0.3
       dayjs: 1.11.21
@@ -3944,7 +3969,7 @@ snapshots:
       - '@types/node'
       - crossws
 
-  '@h3ravel/shared@2.2.6(@types/node@25.9.5)':
+  '@h3ravel/shared@2.2.7(@types/node@25.9.5)':
     dependencies:
       '@cli-prompts/multiline': 1.0.0
       '@inquirer/prompts': 7.10.1(@types/node@25.9.5)
@@ -3961,11 +3986,11 @@ snapshots:
       - '@types/node'
       - crossws
 
-  '@h3ravel/support@2.2.6(@types/node@25.9.5)(h3@2.0.1-rc.26)':
+  '@h3ravel/support@2.2.7(@types/node@25.9.5)(h3@2.0.1-rc.26)':
     dependencies:
       '@h3ravel/collect.js': 5.4.0
-      '@h3ravel/contracts': 2.2.6
-      '@h3ravel/shared': 2.2.6(@types/node@25.9.5)
+      '@h3ravel/contracts': 2.2.7
+      '@h3ravel/shared': 2.2.7(@types/node@25.9.5)
       dayjs: 1.11.21
       luxon: 3.7.2
     optionalDependencies:
@@ -4825,12 +4850,12 @@ snapshots:
     dependencies:
       sprintf-js: 1.0.3
 
-  arkormx@2.12.7(@types/node@25.9.5)(h3@2.0.1-rc.26)(tsdown@0.22.14(tsx@4.23.1)(typescript@6.0.3)):
+  arkormx@2.12.18(@types/node@25.9.5)(h3@2.0.1-rc.26)(tsdown@0.22.14(tsx@4.23.1)(typescript@6.0.3)):
     dependencies:
       '@h3ravel/collect.js': 5.4.0
       '@h3ravel/musket': 2.2.14(@types/node@25.9.5)(tsdown@0.22.14(tsx@4.23.1)(typescript@6.0.3))
-      '@h3ravel/shared': 2.2.6(@types/node@25.9.5)
-      '@h3ravel/support': 2.2.6(@types/node@25.9.5)(h3@2.0.1-rc.26)
+      '@h3ravel/shared': 2.2.7(@types/node@25.9.5)
+      '@h3ravel/support': 2.2.7(@types/node@25.9.5)(h3@2.0.1-rc.26)
       dotenv: 17.4.2
       jiti: 2.7.0
       kysely: 0.28.17
